@@ -1,0 +1,19 @@
+{
+  "pairs": [
+    { "id": "cmp-suhrawardy", "title": "Suhrawardy Udyan", "loc": "loc-01",
+      "then": { "src": "public/images/then-suhrawardy.jpg", "caption": "The Racecourse Maidan, March 1971", "credit": "Archival photograph to be supplied with a verified credit." },
+      "now": { "src": "public/images/now-suhrawardy.jpg", "caption": "Suhrawardy Udyan today", "credit": "Present-day photograph to be supplied with credit." } },
+    { "id": "cmp-mujibnagar", "title": "Mujibnagar", "loc": "loc-05",
+      "then": { "src": "public/images/then-mujibnagar.jpg", "caption": "Baidyanathtala, April 1971", "credit": "Archival photograph to be supplied with a verified credit." },
+      "now": { "src": "public/images/now-mujibnagar.jpg", "caption": "Mujibnagar Memorial Complex today", "credit": "Present-day photograph to be supplied with credit." } },
+    { "id": "cmp-savar", "title": "National Martyrs' Memorial", "loc": "loc-09",
+      "then": { "src": "public/images/then-savar.jpg", "caption": "Memorial under construction (archival)", "credit": "Archival photograph to be supplied with a verified credit." },
+      "now": { "src": "public/images/now-savar.jpg", "caption": "The memorial today", "credit": "Present-day photograph to be supplied with credit." } },
+    { "id": "cmp-rayerbazar", "title": "Rayerbazar", "loc": "loc-08",
+      "then": { "src": "public/images/then-rayerbazar.jpg", "caption": "Rayerbazar killing field, December 1971", "credit": "Archival photograph to be supplied with a verified credit." },
+      "now": { "src": "public/images/now-rayerbazar.jpg", "caption": "Martyred Intellectuals Memorial today", "credit": "Present-day photograph to be supplied with credit." } },
+    { "id": "cmp-kalurghat", "title": "Kalurghat", "loc": "loc-03",
+      "then": { "src": "public/images/then-kalurghat.jpg", "caption": "Kalurghat transmitter centre, 1971", "credit": "Archival photograph to be supplied with a verified credit." },
+      "now": { "src": "public/images/now-kalurghat.jpg", "caption": "Kalurghat today", "credit": "Present-day photograph to be supplied with credit." } }
+  ]
+}

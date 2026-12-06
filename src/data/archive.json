@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "beginning", "letter": "A", "name": "The Beginning",
+      "articles": [
+        { "title": "The 7 March speech", "text": "On 7 March 1971 Sheikh Mujibur Rahman addressed a vast public meeting at the Ramna Racecourse. He did not make a formal declaration, but his call to prepare for resistance, delivered in roughly nineteen minutes, is regarded as a de facto declaration of independence. UNESCO recognised the speech as documentary heritage in 2017.", "loc": "loc-01", "links": [{ "title": "Banglapedia: Seventh March Address", "url": "https://en.banglapedia.org/index.php/Seventh_March_Address" }] },
+        { "title": "The declaration of independence", "text": "After the Pakistan Army began Operation Searchlight on the night of 25 March, independence was declared in the early hours of 26 March. A message was carried by wireless and, that evening and the next, broadcasts from Kalurghat announced independence on behalf of Sheikh Mujibur Rahman. Accounts of precisely who broadcast what, and when, differ in detail.", "loc": "loc-03", "links": [{ "title": "Banglapedia: Swadhin Bangla Betar Kendra", "url": "https://en.banglapedia.org/index.php/Swadhin_Bangla_Betar_Kendra" }] },
+        { "title": "Formation of the provisional government", "text": "The provisional government was formed on 10 April 1971 and took its oath at Baidyanathtala, Meherpur, on 17 April. The place was renamed Mujibnagar, and the government conducted its work from Kolkata.", "loc": "loc-05", "links": [{ "title": "Banglapedia: Mujibnagar Government", "url": "https://en.banglapedia.org/index.php/Mujibnagar_Government" }] }
+      ]
+    },
+    {
+      "id": "resistance", "letter": "B", "name": "The Resistance",
+      "articles": [
+        { "title": "Organising the liberation forces", "text": "Bengali soldiers, police, paramilitaries and civilians joined the resistance. At Teliapara on 4 April 1971 senior Bengali officers met Colonel M. A. G. Osmani to coordinate operations, and in the following weeks Colonel Osmani was made Commander-in-Chief of the liberation forces.", "loc": "loc-04", "links": [{ "title": "The Financial Express: Historic role of Teliapara HQ", "url": "https://thefinancialexpress.com.bd/views/reviews/historic-role-of-teliapara-hq-in-liberation-war" }] },
+        { "title": "Swadhin Bangla Betar Kendra", "text": "The station began at Kalurghat, was bombed on 30 March, and later broadcast from across the border. Programmes such as Charampatra and Jallader Darbar became widely loved. On 6 December 1971 it was renamed Bangladesh Betar.", "loc": "loc-03", "links": [{ "title": "Banglapedia: Swadhin Bangla Betar Kendra", "url": "https://en.banglapedia.org/index.php/Swadhin_Bangla_Betar_Kendra" }] },
+        { "title": "Selected freedom fighters", "text": "Shahjahan Miah, a wireless operator at Rajarbagh Police Lines, sent the emergency message on the night of 25 March. Hiramoni Santal and Sabitri Nayek of Chanpur Tea Garden in Habiganj were recognised as freedom fighters in 2013. Colonel M. A. G. Osmani commanded the liberation forces.", "loc": "loc-02", "links": [{ "title": "The Daily Star: Red stains in green gardens", "url": "https://www.thedailystar.net/supplements/victory-day-special-2021/news/red-stains-green-gardens-2918616" }] }
+      ],
+      "sectors": true
+    },
+    {
+      "id": "sacrifice", "letter": "C", "name": "The Sacrifice",
+      "articles": [
+        { "title": "Civilian suffering", "text": "Civilians were targeted in massacres across the country, among them at Chuknagar on 20 May 1971. The total number killed during the war remains debated, and published estimates differ widely.", "loc": "loc-06", "links": [{ "title": "The Daily Star: Chuknagar, a sea of blood", "url": "https://www.thedailystar.net/node/3027756" }] },
+        { "title": "The refugee crisis", "text": "Millions of people crossed into India to escape the violence, often along routes such as the one that passed through Chuknagar. Exact figures vary by source and are not given here.", "loc": "loc-06", "links": [{ "title": "The Business Standard: The massacre at Chuknagar", "url": "https://www.tbsnews.net/node/634882" }] },
+        { "title": "Martyred intellectuals", "text": "Teachers, doctors, journalists, artists and writers were abducted and killed in the last days of the war. Their bodies were later found at Rayerbazar and Mirpur. 14 December is observed as Martyred Intellectuals Day.", "loc": "loc-08", "links": [{ "title": "The Daily Star: A tale of tragedy", "url": "https://www.thedailystar.net/star-weekend/heritage/tale-tragedy-1330360" }] },
+        { "title": "Killing fields and memorials", "text": "Hundreds of killing fields exist across the country. In Dhaka the best known are Rayerbazar and sites in Mirpur. Jalladkhana has been fully preserved by the Liberation War Museum.", "loc": "loc-07", "links": [{ "title": "Liberation War Museum", "url": "https://www.liberationwarmuseumbd.org/" }] }
+      ]
+    },
+    {
+      "id": "victory", "letter": "D", "name": "The Victory",
+      "articles": [
+        { "title": "The final phase of the war", "text": "In December 1971 joint forces of Bangladesh and India advanced on Dhaka. India formally recognised Bangladesh on 6 December, and the war ended ten days later.", "loc": "loc-10", "links": [{ "title": "Banglapedia: Swadhin Bangla Betar Kendra (recognition on 6 December)", "url": "https://en.banglapedia.org/index.php/Swadhin_Bangla_Betar_Kendra" }] },
+        { "title": "The surrender on 16 December", "text": "At the Ramna Racecourse Lieutenant General A. A. K. Niazi signed the Instrument of Surrender before Lieutenant General Jagjit Singh Aurora. The document is timed at 16:31 IST.", "loc": "loc-10", "links": [{ "title": "Prothom Alo 1971 archive: Instrument of Surrender", "url": "https://1971.prothomalo.com/documents/india/instrument-of-surrender-signed-at-dacca-at-1631-hours-ist-on-16-dec-1971" }] },
+        { "title": "The birth of independent Bangladesh", "text": "The provisional government that took its oath at Mujibnagar returned to Dhaka afterwards. The National Martyrs' Memorial at Savar, inaugurated on 16 December 1982, is the national symbol of remembrance.", "loc": "loc-09", "links": [{ "title": "Banglapedia: National Martyrs' Memorial", "url": "https://en.banglapedia.org/index.php/National_Martyrs%E2%80%99_Memorial" }] }
+      ]
+    }
+  ],
+  "resources": [
+    { "title": "Banglapedia: National Encyclopedia of Bangladesh", "url": "https://en.banglapedia.org/", "note": "Primary reference for dates, places and names." },
+    { "title": "Liberation War Museum", "url": "https://www.liberationwarmuseumbd.org/", "note": "Museum, archive and preserved killing fields." },
+    { "title": "Muktijuddho e-Archive", "url": "https://muktijuddho.org/", "note": "Digital archive of documents and testimonies." },
+    { "title": "UNESCO", "url": "https://www.unesco.org/", "note": "Memory of the World Register, including the 7 March speech." }
+  ]
+}

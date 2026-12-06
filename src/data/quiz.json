@@ -1,0 +1,21 @@
+{
+  "title": "How well do you know 1971?",
+  "tiers": [
+    { "min": 0, "max": 3, "name": "The Journey Begins", "text": "Every explorer starts somewhere. Revisit the map and read the stories again." },
+    { "min": 4, "max": 6, "name": "History Explorer", "text": "You know the outline of the story. Keep exploring the places behind it." },
+    { "min": 7, "max": 8, "name": "Guardian of History", "text": "You carry the memory of 1971 well. Share it with others." },
+    { "min": 9, "max": 10, "name": "Keeper of Liberation", "text": "Outstanding. You know the places and stories that shaped a nation." }
+  ],
+  "questions": [
+    { "q": "Where did Sheikh Mujibur Rahman deliver his historic speech of 7 March 1971?", "options": ["Racecourse Maidan (now Suhrawardy Udyan), Dhaka", "Central Shaheed Minar, Dhaka", "Curzon Hall, Dhaka University", "Mujibnagar, Meherpur"], "answer": 0, "explain": "The speech was delivered at the Racecourse Maidan, today's Suhrawardy Udyan, to an enormous crowd.", "loc": "loc-01" },
+    { "q": "On which date did the Pakistan Army launch Operation Searchlight in Dhaka?", "options": ["7 March 1971", "25 March 1971", "17 April 1971", "16 December 1971"], "answer": 1, "explain": "Operation Searchlight began on the night of 25 March 1971.", "loc": "loc-02" },
+    { "q": "Bengali policemen put up early armed resistance on 25 March at which place?", "options": ["Rajarbagh Police Lines", "Teliapara Tea Garden", "Jalladkhana", "Savar"], "answer": 0, "explain": "Police at Rajarbagh Police Lines in Dhaka resisted the army attack with .303 rifles.", "loc": "loc-02" },
+    { "q": "Which radio station began clandestine broadcasts from the Kalurghat transmitter in March 1971?", "options": ["Radio Pakistan, Dhaka", "Voice of America", "Swadhin Bangla Betar Kendra", "BBC Bangla"], "answer": 2, "explain": "The Swadhin Bangla (Biplobi) Betar Kendra began transmitting from Kalurghat outside Chattogram.", "loc": "loc-03" },
+    { "q": "What took place at Teliapara Tea Garden on 4 April 1971?", "options": ["The provisional government took its oath", "The Pakistan Army surrendered", "Senior Bengali officers met to organise the liberation forces", "The 7 March speech was delivered"], "answer": 2, "explain": "Colonel Osmani and Bengali officers met at the tea estate manager's bungalow to organise the forces.", "loc": "loc-04" },
+    { "q": "Where did the provisional government of Bangladesh take its oath on 17 April 1971?", "options": ["Agartala", "Baidyanathtala, Meherpur", "Chattogram", "Sylhet"], "answer": 1, "explain": "The oath was taken at Baidyanathtala in Meherpur, which was renamed Mujibnagar.", "loc": "loc-05" },
+    { "q": "In which district is Chuknagar, the site of the massacre of 20 May 1971?", "options": ["Rajshahi", "Sylhet", "Barishal", "Khulna"], "answer": 3, "explain": "Chuknagar is in Dumuria upazila of Khulna district, close to the Indian border.", "loc": "loc-06" },
+    { "q": "On which date is Martyred Intellectuals Day observed?", "options": ["14 December", "21 February", "26 March", "7 March"], "answer": 0, "explain": "14 December remembers the intellectuals abducted and killed just before victory.", "loc": "loc-08" },
+    { "q": "Where is the National Martyrs' Memorial located?", "options": ["Mirpur", "Savar", "Narayanganj", "Mujibnagar"], "answer": 1, "explain": "The National Martyrs' Memorial stands at Savar, about 35 km from Dhaka.", "loc": "loc-09" },
+    { "q": "Who signed the Instrument of Surrender for the Pakistan Eastern Command on 16 December 1971?", "options": ["Yahya Khan", "Tikka Khan", "Lt Gen A. A. K. Niazi", "Zulfikar Ali Bhutto"], "answer": 2, "explain": "Lieutenant General A. A. K. Niazi signed at the Racecourse in Dhaka.", "loc": "loc-10" }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "categories": {
+    "The Beginning": { "color": "#A9C5E8", "blurb": "Political awakening and the formation of a government" },
+    "The Resistance": { "color": "#3478C8", "blurb": "Armed resistance and organisation of the liberation forces" },
+    "The Sacrifice": { "color": "#6F91BC", "blurb": "The human cost of the war" },
+    "The Victory": { "color": "#DCE5F0", "blurb": "Surrender and the birth of a nation" }
+  },
+  "locations": [
+    {
+      "id": "loc-01",
+      "order": 1,
+      "name": "Suhrawardy Udyan",
+      "alias": "then Ramna Racecourse Maidan",
+      "district": "Dhaka",
+      "lat": 23.7330,
+      "lng": 90.3980,
+      "category": "The Beginning",
+      "dateLabel": "7 March 1971",
+      "cardTitle": "The Speech That Awakened a Nation",
+      "intro": "A vast public meeting at the Racecourse Maidan became the political turning point of 1971.",
+      "account": [
+        "On 3 March 1971 Sheikh Mujibur Rahman announced a programme of non-cooperation at a rally at Paltan Maidan. A larger public meeting was set for 7 March at the Ramna Racecourse Maidan, today's Suhrawardy Udyan.",
+        "Before an enormous crowd (estimates of its size vary widely, from several hundred thousand to over a million), he spoke for roughly nineteen minutes. He set out the people's demands, called on Bengalis to prepare for resistance and to turn every house into a fortress. He stopped short of a formal declaration of independence, but closed by saying that the struggle this time was a struggle for emancipation."
+      ],
+      "significance": "The speech became a defining moment in the political struggle for independence. In 2017 UNESCO added the speech to its Memory of the World International Register.",
+      "image": { "src": "public/images/loc-01-7-march.jpg", "alt": "Archival photograph of the 7 March 1971 public meeting at the Racecourse Maidan", "credit": "Archival photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Banglapedia: Seventh March Address", "url": "https://en.banglapedia.org/index.php/Seventh_March_Address" },
+        { "title": "The Daily Star: The speech that galvanised a nation", "url": "https://www.thedailystar.net/node/2055985" },
+        { "title": "Dhaka Tribune: Historic March 7 speech", "url": "https://www.dhakatribune.com/amp/bangladesh/375634/historic-march-7-speech-friday-the-day-that" }
+      ],
+      "coordNote": "Park centroid, Ramna, Dhaka.",
+      "review": ["Crowd size is estimated differently by different sources and is stated as a range."]
+    },
+    {
+      "id": "loc-02",
+      "order": 2,
+      "name": "Rajarbagh Police Lines",
+      "district": "Dhaka",
+      "lat": 23.7385,
+      "lng": 90.4165,
+      "category": "The Resistance",
+      "dateLabel": "25 March 1971",
+      "cardTitle": "When Resistance Began",
+      "intro": "On the night of Operation Searchlight, Bengali policemen fought back with .303 rifles.",
+      "account": [
+        "When the Pakistan Army launched Operation Searchlight on the night of 25 March 1971, Rajarbagh Police Lines was among its first targets. Warned by a patrol that army trucks were moving towards the city, Bengali police personnel built barricades and prepared to defend the compound with .303 rifles.",
+        "Wireless operator Shahjahan Miah sent an emergency message to police stations across the country about the attack. A short but sharp resistance followed against a far better armed force. Very few of those inside survived, and the exact number of police killed is not firmly established; reported figures differ."
+      ],
+      "significance": "The resistance at Rajarbagh became an important early episode of armed resistance during the Liberation War. Today the Bangladesh Police Liberation War Museum stands at Rajarbagh.",
+      "image": { "src": "public/images/loc-02-rajarbagh.jpg", "alt": "Rajarbagh Police Lines, Dhaka", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "The Daily Star: Bangladesh Police in Liberation War", "url": "https://www.thedailystar.net/supplements/news/bangladesh-police-liberation-war-1840564" },
+        { "title": "Prothom Alo English: A glorious history illuminated by the spirit of resistance", "url": "https://en.prothomalo.com/bangladesh/vyeyttrnl1" },
+        { "title": "Bangladesh Police (National Portal): Police in the Liberation War", "url": "https://police.portal.gov.bd/site/page/426b6e31-1682-46fd-b9cd-48aa0a20e89f" }
+      ],
+      "coordNote": "Approximate centre of the compound.",
+      "review": ["Number of police personnel killed is not stated on the site (reports vary)."]
+    },
+    {
+      "id": "loc-03",
+      "order": 3,
+      "name": "Kalurghat",
+      "district": "Chattogram",
+      "lat": 22.395,
+      "lng": 91.905,
+      "category": "The Resistance",
+      "dateLabel": "26–30 March 1971",
+      "cardTitle": "Broadcasting Independence",
+      "intro": "From a transmitter on the edge of Chattogram, the voice of resistance went on air.",
+      "account": [
+        "With the Pakistan Army in control of the Dhaka radio station on 26 March 1971, a group of Bengali broadcasters and engineers began transmissions from the Kalurghat transmitter centre outside Chattogram. The clandestine station called itself Swadhin Bangla Biplobi Betar Kendra and carried messages calling for independence and resistance, including the announcement read by Major Ziaur Rahman on behalf of Sheikh Mujibur Rahman.",
+        "The Kalurghat transmitter was bombed on 30 March and the broadcasters withdrew towards the border. The station was later re-established from across the border, took the name Swadhin Bangla Betar Kendra and continued broadcasting until it became Bangladesh Betar on 6 December 1971."
+      ],
+      "significance": "Radio became a vital medium for communicating messages of resistance and encouraging people during the early days of the war.",
+      "image": { "src": "public/images/loc-03-kalurghat.jpg", "alt": "Kalurghat radio transmitter centre, Chattogram", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Banglapedia: Swadhin Bangla Betar Kendra", "url": "https://en.banglapedia.org/index.php/Swadhin_Bangla_Betar_Kendra" },
+        { "title": "The Daily Star: Swadhin Bangla Betar Kendro and Bangladesh's Declaration of Independence", "url": "https://www.thedailystar.net/swadhin-bangla-betar-kendro-and-bangladeshs-declaration-of-independence-52001" }
+      ],
+      "coordNote": "APPROXIMATE. Verify the transmitter site against a primary map before launch.",
+      "review": ["Exact coordinates of the transmitter site need confirmation.", "Accounts differ on which announcement was broadcast on which evening (26 or 27 March) and on the station's later start dates; the text deliberately stays general."]
+    },
+    {
+      "id": "loc-04",
+      "order": 4,
+      "name": "Teliapara Tea Garden",
+      "district": "Habiganj",
+      "lat": 24.12,
+      "lng": 91.3,
+      "category": "The Resistance",
+      "dateLabel": "4 April 1971",
+      "cardTitle": "The Strategy Behind the Struggle",
+      "intro": "In a tea estate manager's bungalow, Bengali officers met to organise the fight.",
+      "account": [
+        "On 4 April 1971 Colonel M. A. G. Osmani met officers of the 2nd and 4th East Bengal Regiment and other Bengali officers at the manager's bungalow of Teliapara Tea Garden in Madhabpur upazila. Representatives from India, including an officer of the Border Security Force and the Agartala district magistrate, were also present.",
+        "The meeting discussed how to organise the rebel units and coordinate operations, and how to obtain assistance. A follow-up meeting on 10 April approved additional operational zones. Teliapara continued to serve as a base and training location, and 4 April is observed locally as Teliapara Day."
+      ],
+      "significance": "The meeting was an important step in developing the military command structure of the Liberation War.",
+      "image": { "src": "public/images/loc-04-teliapara.jpg", "alt": "Teliapara Tea Garden manager's bungalow, Habiganj", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Habiganj District Portal: Teliapara Tea Garden", "url": "https://www.habiganj.gov.bd/en/site/top_banner/9qQT-তেলিয়াপাড়া-চা-বাগান-সংলগ্ন-মুক্তিযুদ্ধের-স্মৃতিসৌধ-মাধবপুর" },
+        { "title": "The Financial Express: Historic role of Teliapara HQ in Liberation War", "url": "https://thefinancialexpress.com.bd/views/reviews/historic-role-of-teliapara-hq-in-liberation-war" },
+        { "title": "The Daily Star: Teliapara strategic meeting", "url": "https://www.thedailystar.net/node/57604" }
+      ],
+      "coordNote": "APPROXIMATE (within a few km). Verify against the estate's mapped location before launch.",
+      "review": ["Coordinates are approximate.", "Lists of attendees differ between accounts, so the text names only Colonel Osmani and the 2nd and 4th East Bengal Regiment officers."]
+    },
+    {
+      "id": "loc-05",
+      "order": 5,
+      "name": "Mujibnagar",
+      "alias": "Baidyanathtala",
+      "district": "Meherpur",
+      "lat": 23.65,
+      "lng": 88.6,
+      "category": "The Beginning",
+      "dateLabel": "17 April 1971",
+      "cardTitle": "A Government for a Nation",
+      "intro": "In a mango orchard at Baidyanathtala, the provisional government took its oath.",
+      "account": [
+        "The provisional government of Bangladesh was formed on 10 April 1971 from the senior leaders of the Awami League. On 17 April 1971 it took its oath at Baidyanathtala in Meherpur, in a mango grove close to the Indian border. Sheikh Mujibur Rahman, in his absence, was named President, with Syed Nazrul Islam as Acting President and Tajuddin Ahmad as Prime Minister.",
+        "The proclamation of independence was read out at the ceremony and Baidyanathtala was renamed Mujibnagar. Soon afterwards the government's day-to-day activities were conducted from Kolkata, which is why it is also called the government in exile. Colonel M. A. G. Osmani was appointed Commander-in-Chief of the liberation forces."
+      ],
+      "significance": "It provided political leadership and an organised government for the Liberation War.",
+      "image": { "src": "public/images/loc-05-mujibnagar.jpg", "alt": "Mujibnagar Memorial Complex, Meherpur", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Banglapedia: Mujibnagar", "url": "https://en.banglapedia.org/index.php/Mujibnagar" },
+        { "title": "Banglapedia: Mujibnagar Government", "url": "https://en.banglapedia.org/index.php/Mujibnagar_Government" },
+        { "title": "Banglapedia: Mujibnagar Smriti Saudha", "url": "https://en.banglapedia.org/index.php/Mujibnagar_Smriti_Saudha" }
+      ],
+      "coordNote": "23.65 N, 88.60 E, the coordinates published for Mujibnagar Upazila.",
+      "review": []
+    },
+    {
+      "id": "loc-06",
+      "order": 6,
+      "name": "Chuknagar",
+      "district": "Khulna",
+      "lat": 22.842,
+      "lng": 89.215,
+      "category": "The Sacrifice",
+      "dateLabel": "20 May 1971",
+      "cardTitle": "The Human Cost of Freedom",
+      "intro": "A river-bank bazaar, a route of escape, and one of the deadliest days of the war.",
+      "account": [
+        "Chuknagar, a small bazaar on the Bhadra river in Dumuria upazila, lay close to the Indian border and became a transit point for people fleeing Khulna, Bagerhat and neighbouring districts. On 20 May 1971 Pakistani troops, assisted by local auxiliaries, opened fire on the crowd of refugees gathered there.",
+        "Chuknagar is widely described by researchers and journalists as the largest single-day massacre of the war. No official count exists. Estimates of the dead range from several thousand to around ten thousand, and these figures are contested, so they should be read as estimates and not as established fact."
+      ],
+      "significance": "The location represents the immense suffering of ordinary people during the violence of 1971.",
+      "image": { "src": "public/images/loc-06-chuknagar.jpg", "alt": "Chuknagar memorial, Dumuria, Khulna", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "The Daily Star: Chuknagar, a sea of blood", "url": "https://www.thedailystar.net/node/3027756" },
+        { "title": "Dhaka Tribune: Chuknagar, site of largest massacre in Liberation War", "url": "https://www.dhakatribune.com/amp/bangladesh/368202/chuknagar-site-of-largest-massacre-in-liberation" },
+        { "title": "The Business Standard: The massacre at Chuknagar", "url": "https://www.tbsnews.net/node/634882" }
+      ],
+      "coordNote": "APPROXIMATE. Verify against the memorial's mapped location.",
+      "review": ["Casualty figures are disputed. The site deliberately gives a range and labels it an estimate.", "Coordinates are approximate."]
+    },
+    {
+      "id": "loc-07",
+      "order": 7,
+      "name": "Jalladkhana",
+      "alias": "Mirpur",
+      "district": "Dhaka",
+      "lat": 23.8045,
+      "lng": 90.3585,
+      "category": "The Sacrifice",
+      "dateLabel": "1971",
+      "cardTitle": "Remembering the Unremembered",
+      "intro": "A killing field in Mirpur, preserved so that its victims are not forgotten.",
+      "account": [
+        "During 1971 Mirpur was the site of detention, torture and killing. Jalladkhana is one of several killing fields in the area and is associated with the killing of civilians by Pakistani forces and their local collaborators.",
+        "Of the killing fields in Dhaka, Jalladkhana is the one that has been fully preserved by the Liberation War Museum. No reliable total of those killed here is established, and this site does not offer one."
+      ],
+      "significance": "It preserves the memory of victims of the 1971 genocide.",
+      "image": { "src": "public/images/loc-07-jalladkhana.jpg", "alt": "Jalladkhana Killing Field Memorial, Mirpur", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Liberation War Museum", "url": "https://www.liberationwarmuseumbd.org/" },
+        { "title": "Asia News Network: Martyred Intellectuals Day, in search of the forgotten killing fields", "url": "https://asianews.network/?p=126392" },
+        { "title": "The Daily Star: A tale of tragedy", "url": "https://www.thedailystar.net/star-weekend/heritage/tale-tragedy-1330360" }
+      ],
+      "coordNote": "APPROXIMATE (Mirpur). Verify against the Liberation War Museum's mapped site.",
+      "review": ["Coordinates are approximate.", "Add the museum's own page for the site once confirmed."]
+    },
+    {
+      "id": "loc-08",
+      "order": 8,
+      "name": "Rayerbazar",
+      "district": "Dhaka",
+      "lat": 23.7462,
+      "lng": 90.3592,
+      "category": "The Sacrifice",
+      "dateLabel": "14 December 1971",
+      "cardTitle": "The Intellectuals We Lost",
+      "intro": "Two days before victory, teachers, doctors, journalists and writers were taken from their homes.",
+      "account": [
+        "In the final days of the war, Bengali intellectuals including teachers, doctors, journalists, artists and writers were abducted from their homes, taken blindfolded to torture cells in several parts of Dhaka and later killed by Pakistani forces and their collaborators. 14 December is observed as Martyred Intellectuals Day.",
+        "After the surrender, many bodies were found in killing fields such as Rayerbazar and Mirpur. The Martyred Intellectuals Memorial at Rayerbazar was built between 1996 and 1999. The national wreath-laying ceremony is held at the separate memorial in Mirpur."
+      ],
+      "significance": "Their deaths represented an attempt to deprive the emerging country of its intellectual leadership.",
+      "image": { "src": "public/images/loc-08-rayerbazar.jpg", "alt": "Martyred Intellectuals Memorial, Rayerbazar", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "The Daily Star: A tale of tragedy", "url": "https://www.thedailystar.net/star-weekend/heritage/tale-tragedy-1330360" },
+        { "title": "Dhaka Tribune: Dhaka's killing fields, where their bodies were dumped", "url": "https://www.dhakatribune.com/amp/bangladesh/bangladesh-others/42568/dhaka%E2%80%99s-killing-fields-where-their-bodies-were" },
+        { "title": "Martyred Intellectuals Day (Wikipedia, citing Banglapedia)", "url": "https://www.wikipedia.com/wiki/Martyred_intellectual" }
+      ],
+      "coordNote": "Memorial at Rayerbazar, Mohammadpur.",
+      "review": ["The number of intellectuals killed is not stated because published figures differ."]
+    },
+    {
+      "id": "loc-09",
+      "order": 9,
+      "name": "National Martyrs' Memorial",
+      "alias": "Jatiya Smriti Soudha",
+      "district": "Dhaka (Savar)",
+      "lat": 23.9095,
+      "lng": 90.2615,
+      "category": "The Victory",
+      "dateLabel": "16 December 1971 / Memorial inaugurated 16 December 1982",
+      "cardTitle": "Their Sacrifice, Our Independence",
+      "intro": "Seven folded planes rising towards the sky, in memory of those who gave their lives.",
+      "account": [
+        "The National Martyrs' Memorial at Savar, about 35 km north-west of Dhaka, honours those who died in the Liberation War. Its design, by architect Syed Moinul Hossain, was chosen from 57 entries in a national competition held in 1978.",
+        "Built in phases from 1972, the memorial's central monument consists of seven isosceles triangular planes rising to 150 feet, set in a landscaped complex of about 34 hectares. It was inaugurated on 16 December 1982."
+      ],
+      "significance": "It stands as the national symbol of remembrance for the martyrs of 1971.",
+      "image": { "src": "public/images/loc-09-national-martyrs-memorial.jpg", "alt": "National Martyrs' Memorial, Savar", "credit": "Photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Banglapedia: National Martyrs' Memorial", "url": "https://en.banglapedia.org/index.php/National_Martyrs%E2%80%99_Memorial" },
+        { "title": "The Daily Star: A monument of Bangladesh and the world", "url": "https://www.thedailystar.net/perspective/monument-bangladesh-and-the-world-1332946" }
+      ],
+      "coordNote": "APPROXIMATE (within a few hundred metres).",
+      "review": ["The inauguration date (16 Dec 1982) comes from the project brief; the Banglapedia page consulted does not state it. Confirm before launch."]
+    },
+    {
+      "id": "loc-10",
+      "order": 10,
+      "name": "Suhrawardy Udyan",
+      "alias": "then Ramna Racecourse Maidan",
+      "district": "Dhaka",
+      "lat": 23.7330,
+      "lng": 90.3980,
+      "category": "The Victory",
+      "dateLabel": "16 December 1971",
+      "cardTitle": "The Day Bangladesh Won",
+      "intro": "In the same park where the call for freedom was heard in March, the war ended in December.",
+      "account": [
+        "On 16 December 1971 Lieutenant General A. A. K. Niazi, commander of the Pakistan Eastern Command, signed the Instrument of Surrender at the Ramna Racecourse before Lieutenant General Jagjit Singh Aurora, commander of the joint forces of Bangladesh and India. Air Commodore A. K. Khandker, Deputy Commander-in-Chief of the Bangladesh Forces, was present on the Bangladeshi side. The document is timed at 16:31 Indian Standard Time.",
+        "More than ninety thousand Pakistani personnel were included in the surrender (figures cited vary slightly). The Swadhinata Stambha (Independence Monument) now stands in Suhrawardy Udyan near the place of the ceremony."
+      ],
+      "significance": "The surrender marked the end of the Liberation War and the emergence of independent Bangladesh.",
+      "image": { "src": "public/images/loc-10-surrender.jpg", "alt": "Lt Gen Niazi signing the Instrument of Surrender, 16 December 1971", "credit": "Archival photograph to be supplied with a verified credit." },
+      "sources": [
+        { "title": "Prothom Alo 1971 archive: Instrument of Surrender", "url": "https://1971.prothomalo.com/documents/india/instrument-of-surrender-signed-at-dacca-at-1631-hours-ist-on-16-dec-1971" },
+        { "title": "The Business Standard: How a race course became the stage for Bangladesh's independence", "url": "https://www.tbsnews.net/node/1019691" },
+        { "title": "Dawn: A leaf from history, the fall and surrender", "url": "https://dawn.com/news/718001/a-leaf-from-history-the-fall-and-surrender" }
+      ],
+      "coordNote": "Shares coordinates with Location 01 by design.",
+      "review": ["Who attended as witnesses varies slightly between accounts; confirm the sentence about Air Commodore Khandker against the Ministry of Liberation War Affairs record."]
+    }
+  ]
+}

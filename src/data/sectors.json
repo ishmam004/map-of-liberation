@@ -1,0 +1,23 @@
+{
+  "review": "Compiled from Banglapedia and widely used published lists of the 11 sectors, which establish the sectors in July 1971. Area descriptions are simplified, in words only; no boundaries are drawn. Verify every row against the Ministry of Defence gazette (1973) and Banglapedia before public launch.",
+  "intro": "At the Sector Commanders' Conference held in July 1971 (11 to 17 July in most accounts) the liberation forces were organised into eleven sectors, each under a commander directing guerrilla operations through sub-sectors.",
+  "sectors": [
+    { "n": 1, "area": "Chattogram district and the Chattogram Hill Tracts, up to the Feni River", "commanders": ["Maj Ziaur Rahman", "Capt Rafiqul Islam"], "note": "Headquarters at Harina." },
+    { "n": 2, "area": "Parts of Noakhali, Comilla, Dhaka and Faridpur", "commanders": ["Maj Khaled Mosharraf", "Maj A. T. M. Haider"], "note": "" },
+    { "n": 3, "area": "Parts of Comilla, Sylhet and the Dhaka region", "commanders": ["Maj K. M. Shafiullah", "Maj A. N. M. Nuruzzaman"], "note": "Maj Shafiullah established a headquarters at Teliapara Tea Garden." },
+    { "n": 4, "area": "Eastern Sylhet", "commanders": ["Maj C. R. Dutta"], "note": "" },
+    { "n": 5, "area": "Northern Sylhet", "commanders": ["Maj Mir Shawkat Ali"], "note": "" },
+    { "n": 6, "area": "Rangpur and part of Dinajpur", "commanders": ["Wing Cdr M. K. Bashar"], "note": "" },
+    { "n": 7, "area": "Rajshahi, Pabna, Bogra and part of Dinajpur", "commanders": ["Maj Nazmul Haq", "Maj Kazi Nuruzzaman"], "note": "" },
+    { "n": 8, "area": "Kushtia, Jessore, Khulna and part of Faridpur", "commanders": ["Maj Abu Osman Chowdhury", "Maj M. A. Manzoor"], "note": "Mujibnagar lies within this operational region." },
+    { "n": 9, "area": "Barishal, Patuakhali and southern Khulna", "commanders": ["Maj M. A. Jalil", "Maj Joynal Abedin"], "note": "" },
+    { "n": 10, "area": "No fixed territory", "commanders": ["Placed directly under the Commander-in-Chief"], "note": "Naval commandos and the Commander-in-Chief's special force." },
+    { "n": 11, "area": "Mymensingh and Tangail", "commanders": ["Maj Ziaur Rahman (initially)", "Maj Abu Taher", "Flt Lt M. Hamidullah Khan"], "note": "" }
+  ],
+  "sources": [
+    { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+    { "title": "Banglapedia: Manzoor, Major General Muhammad Abul", "url": "https://en.banglapedia.org/index.php/Manzoor,_Major_General_Muhammad_Abul" },
+    { "title": "List of sectors in the Bangladesh Liberation War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+    { "title": "The Daily Star: Sectors and Armed Forces of the Liberation War 1971", "url": "https://archive.thedailystar.net/campus/2008/03/04/feature_sectors.htm" }
+  ]
+}
