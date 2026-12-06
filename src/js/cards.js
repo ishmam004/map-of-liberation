@@ -84,6 +84,8 @@
       var ctx = cv.getContext('2d');
       background(ctx);
       header(ctx, logo);
+      var short = window.MOL_CONFIG && window.MOL_CONFIG.shareUrl;
+      if (short) text(ctx, short.replace(/^https?:\/\//, ''), W / 2, H - 62, '600 28px ' + SANS, C.ice, 'center', 2);
       text(ctx, 'VICTORY DAY 2026  |  16 DECEMBER', W / 2, 262, '500 24px ' + SANS, C.steel, 'center', 5);
 
       if (kind === 'quiz') {

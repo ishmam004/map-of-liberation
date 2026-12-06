@@ -1,8 +1,8 @@
 /* App bootstrap, routing and the home page. All URLs are relative so the site works from any sub-path. */
 (function (MOL) {
   'use strict';
-  var VIEWS = ['home', 'map', 'timeline', 'archive', 'quiz'];
-  var TITLES = { home: 'Map of Liberation', map: 'Explore the Map', timeline: 'Timeline', archive: 'Historical Archive', quiz: 'Test Your Knowledge' };
+  var VIEWS = ['home', 'map', 'timeline', 'archive'];
+  var TITLES = { home: 'Map of Liberation', map: 'Explore the Map', timeline: 'Timeline', archive: 'Historical Archive' };
   var current = null, ready = false;
 
   function parseHash() {
@@ -25,6 +25,7 @@
       requestAnimationFrame(function () {
         MOL.map.resize();
         if (id && MOL.data.locById[id]) MOL.panel.open(id);
+        else if (id && /^sector-\d+$/.test(id)) MOL.panel.openSector(+id.slice(7));
       });
     }
   }
@@ -56,6 +57,13 @@
     d.timeline.events.forEach(function (ev) {
       tp.appendChild(MOL.h('a', { href: '#timeline', onclick: function () { setTimeout(function () { MOL.timeline.select(ev.id); }, 30); } },
         MOL.h('strong', { text: ev.dateLabel }), ev.title));
+    });
+
+    var sl = MOL.$('#shareLink'); sl.textContent = MOL.shareUrl().replace(/^https?:\/\//, ''); sl.href = MOL.shareUrl();
+    MOL.$('#copyLink').addEventListener('click', function () {
+      var b = this, done = function (ok) { b.textContent = ok ? 'Copied' : 'Press Ctrl+C'; setTimeout(function () { b.textContent = 'Copy link'; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(MOL.shareUrl()).then(function () { done(true); }, function () { done(false); });
+      else done(false);
     });
 
     var fs = MOL.$('#footSources'); fs.textContent = '';
@@ -98,7 +106,6 @@
       MOL.initProgressUI();
       MOL.timeline.init();
       MOL.archive.init();
-      MOL.quiz.init();
       completionBanner();
       MOL.$('#loading').hidden = true;
       ready = true;

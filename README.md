@@ -9,11 +9,11 @@ Every path is **relative**, so it works at `https://USERNAME.github.io/map-of-li
 
 ## 1. Project structure
 ```
-index.html                 single page; five views switched by URL hash (#home #map #timeline #archive #quiz)
+index.html                 single page; five views switched by URL hash (#home #map #timeline #archive)
 .nojekyll                  tells GitHub Pages to serve files as they are
 src/css/main.css           design system and layout
-src/js/*.js                modules (util, data, progress, cards, panel, map, timeline, archive, quiz, app)
-src/data/*.json            ALL content: locations, timeline, archive, sectors, quiz, compare, map outline
+src/js/*.js                modules (util, data, progress, cards, panel, map, timeline, archive, badge, app)
+src/data/*.json            ALL content: locations, timeline, archive, sectors, compare, map outline
 src/data/bundle.js         auto-generated copy of the JSON, used only when opened by double-click (file://)
 public/images/             logo + photographs (see public/images/README.md)
 public/icons/              favicon
@@ -55,6 +55,9 @@ Two optional places where the full address is useful once you know it:
 - `index.html`: uncomment/add `<meta property="og:url" content="https://USERNAME.github.io/map-of-liberation/">` and an `og:image` (an absolute URL to a 1200x630 image in `public/images/`), so social links show a preview.
 - Your posts and QR codes.
 
+### Short link (tiny.cc)
+Create your tiny.cc link pointing to `https://USERNAME.github.io/map-of-liberation/`, then open `src/js/config.js` and set `shareUrl: "https://tiny.cc/yourname"`. The footer "Copy link" button, the share text and the downloadable cards will then show the short link. Note: a normal redirect replaces the address bar with the GitHub address after the visitor lands; this cannot be changed from the site itself.
+
 ### Custom domain (optional)
 Settings > Pages > Custom domain. No code changes needed.
 
@@ -64,13 +67,12 @@ Settings > Pages > Custom domain. No code changes needed.
 - [ ] Settings > Pages: branch `main`, folder `/ (root)`; green "Your site is live" banner
 - [ ] Live page loads with no "could not load its data" message (confirms JSON fetch works)
 - [ ] Browser console (F12) shows no red errors other than 404s for photographs not yet added
-- [ ] Nav links Home / Map / Timeline / Archive / Quiz all work; refreshing on `#map` stays on the map
+- [ ] Nav links Home / Map / Timeline / Archive all work; refreshing on `#map` stays on the map
 - [ ] All 10 markers open the right panel; Dhaka button separates markers 01/10, 02, 07, 08
 - [ ] Marker 01/10 offers both events; Previous/Next cycle 01 to 10
 - [ ] Progress reaches `EXPLORED: 10 / 10 LOCATIONS`, completion message and badge appear, badge PNG downloads
 - [ ] Timeline: each event highlights its location and "View on map" opens it
 - [ ] Then & Now slider drags with mouse, touch and keyboard arrows
-- [ ] Quiz runs 10 questions, shows result tier, downloads the result card, replays
 - [ ] Tested on a real phone (map pinch-zoom, bottom sheet, menu)
 - [ ] Logo displays correctly in header, footer and downloaded cards
 - [ ] Photographs added with correct credits (or placeholders accepted knowingly)
@@ -108,3 +110,15 @@ Result card, badge and certificate are generated in the browser as PNG images; n
 
 ## 9. Credits
 Concept and content: BUP Media & Communication Club. Boundary data: Natural Earth (public domain). Sources are listed on each location and in the archive.
+
+
+## Sectors layer (added)
+
+The map has a **Sectors** button. It swaps the ten place markers for the 11 military sectors of 1971. Each sector opens a panel with its headquarters, commanders, reported strength, areas included, sub-sectors and significant events, plus sources. Deep link: `#map/sector-3`. Data lives in `src/data/sectors.json` (run `python3 tools/build-data.py` after editing).
+
+Editorial review before launch:
+- Sector markers are approximate anchor points for the general area, not boundaries. No boundary map is drawn. Sector 10 (naval) has no marker.
+- Headquarters differ by source for Sectors 3, 8 and 9 (Banglapedia vs Wikipedia). Both are shown.
+- Strength figures come from Banglapedia and are labelled as reported. Casualty figures are deliberately left out.
+- Battle-to-sector placement for Dhaka Tribune entries is inferred where that article does not name the sector.
+- Check commanders' dates against the Ministry of Defence gazette and the Liberation War Museum.

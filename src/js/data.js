@@ -2,7 +2,7 @@
    If fetch is blocked (opening index.html from a folder), falls back to src/data/bundle.js. */
 (function (MOL) {
   'use strict';
-  var FILES = ['locations', 'timeline', 'archive', 'sectors', 'quiz', 'compare', 'map'];
+  var FILES = ['locations', 'timeline', 'archive', 'sectors', 'compare', 'map'];
 
   function fetchJson(name) {
     return fetch('src/data/' + name + '.json', { cache: 'no-cache' }).then(function (r) {

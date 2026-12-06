@@ -4,7 +4,7 @@
 (function (MOL) {
   'use strict';
   var KMIN = 1, KMAX = 90, CLUSTER_PX = 30;
-  var svg, gLand, gMarks, tip, stage;
+  var svg, gLand, gMarks, gSec, tip, stage, sectorMode = false, activeSector = null;
   var cw = 800, ch = 600, s0 = 1;
   var view = { k: 1, cx: 0, cy: 0 };
   var M, stacks = [], clusters = [], activeId = null, related = {};
@@ -85,6 +85,42 @@
     });
     stacks.forEach(function (s) { gMarks.appendChild(s.el); });
     gMarks.appendChild(MOL.svg('g', { id: 'clusters' }));
+
+    gSec = MOL.svg('g', { id: 'sectorLayer' });
+    MOL.data.sectors.sectors.forEach(function (sec) { if (sec.anchor) { var p2 = proj(sec.anchor.lat, sec.anchor.lng); sec.el = makeSectorMarker(sec); sec.px = p2[0]; sec.py = p2[1]; gSec.appendChild(sec.el); } });
+    svg.appendChild(gSec);
+  }
+
+  function makeSectorMarker(sec) {
+    var g = MOL.svg('g', { class: 'smarker', tabindex: '-1', role: 'button', 'aria-label': 'Sector ' + sec.n + ', ' + sec.short + '. Press Enter to open.' });
+    g.appendChild(MOL.svg('circle', { r: 24, fill: 'transparent' }));
+    g.appendChild(MOL.svg('rect', { class: 'shalo', x: -19, y: -19, width: 38, height: 38, rx: 6, transform: 'rotate(45)' }));
+    g.appendChild(MOL.svg('rect', { class: 'score', x: -13, y: -13, width: 26, height: 26, rx: 4, transform: 'rotate(45)' }));
+    var t = MOL.svg('text', {}); t.textContent = sec.n; g.appendChild(t);
+    var open = function () { MOL.panel.openSector(sec.n, g); };
+    g.addEventListener('click', function (e) { if (dragged) return; open(); e.stopPropagation(); });
+    g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    g.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      tip.classList.remove('chooser'); tip.textContent = '';
+      tip.appendChild(MOL.h('strong', { text: 'Sector ' + sec.n })); tip.appendChild(MOL.h('small', { text: sec.short }));
+      tip.hidden = false; placeTip(g);
+    });
+    g.addEventListener('pointerleave', hideTip);
+    return g;
+  }
+
+  function setMode(on) {
+    on = !!on; if (on === sectorMode) return;
+    sectorMode = on; closeChooser();
+    svg.classList.toggle('sector-mode', on);
+    MOL.$('#modeSectors').setAttribute('aria-pressed', String(on));
+    MOL.$('#sectorChips').hidden = !on; MOL.$('#sectorNote').hidden = !on; MOL.$('#legend').hidden = on;
+    MOL.$$('.smarker', gSec).forEach(function (m) { m.setAttribute('tabindex', on ? '0' : '-1'); });
+    MOL.$$('.marker', gMarks).forEach(function (m) { m.setAttribute('tabindex', on ? '-1' : '0'); });
+    if (!on && MOL.panel.currentSector()) MOL.panel.close();
+    if (on && MOL.panel.current()) MOL.panel.close();
+    render();
   }
 
   function makeMarker(ls) {
@@ -206,6 +242,13 @@
       st.el.classList.toggle('active', st.ids.indexOf(activeId) >= 0);
       st.el.classList.toggle('related', st.ids.some(function (i) { return related[i]; }));
     });
+    MOL.data.sectors.sectors.forEach(function (sec) {
+      if (!sec.el) return;
+      var p3 = toScreen(sec.px, sec.py);
+      sec.el.setAttribute('transform', 'translate(' + p3[0] + ' ' + p3[1] + ')');
+      sec.el.classList.toggle('active', activeSector === sec.n);
+    });
+    MOL.$$('#sectorChips button').forEach(function (b) { b.classList.toggle('on', activeSector === +b.dataset.n); });
     MOL.emit('render-progress');
   }
 
@@ -340,6 +383,7 @@
     MOL.$('#zoomIn').addEventListener('click', function () { zoomAt(1.6, cw / 2, ch / 2); });
     MOL.$('#zoomOut').addEventListener('click', function () { zoomAt(1 / 1.6, cw / 2, ch / 2); });
     MOL.$('#zoomReset').addEventListener('click', reset);
+    MOL.$('#modeSectors').addEventListener('click', function () { setMode(!sectorMode); });
     MOL.$('#zoomDhaka').addEventListener('click', function () { closeChooser(); fitLocs(['loc-01', 'loc-02', 'loc-07', 'loc-08']); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeChooser(); });
   }
@@ -355,7 +399,28 @@
       });
       if (window.ResizeObserver) new ResizeObserver(resize).observe(stage); else window.addEventListener('resize', resize);
       resize();
+      var chips = MOL.$('#sectorChips'); chips.textContent = '';
+      MOL.data.sectors.sectors.forEach(function (sec) {
+        chips.appendChild(MOL.h('button', { type: 'button', class: 'chip', 'data-n': sec.n, 'aria-label': 'Sector ' + sec.n + ', ' + sec.short, onclick: function () { MOL.panel.openSector(sec.n, this); } }, 'Sector ' + sec.n));
+      });
+      MOL.$('#sectorNote').textContent = MOL.data.sectors.mapNote;
+      MOL.on('sector-open', function (sec) {
+        if (!sectorMode) setMode(true);
+        activeSector = sec.n; activeId = null;
+        var mobile = window.innerWidth <= 860;
+        if (mobile) { var top = stage.getBoundingClientRect().top + window.pageYOffset - 70; window.scrollTo(0, Math.max(0, top)); }
+        setTimeout(function () {
+          resize();
+          if (sec.anchor) {
+            var p4 = proj(sec.anchor.lat, sec.anchor.lng), k = Math.max(view.k, 2.2);
+            animateTo({ k: k, cx: p4[0], cy: p4[1] });
+          }
+        }, mobile ? 80 : 0);
+        render();
+      });
       MOL.on('panel-open', function (loc) {
+        if (sectorMode) setMode(false);
+        activeSector = null;
         activeId = loc.id;
         var mobile = window.innerWidth <= 860;
         if (mobile) {
@@ -366,9 +431,10 @@
         setTimeout(function () { resize(); fitLocs([loc.id], { minK: Math.max(view.k, 5) }); }, mobile ? 80 : 0);
         render();
       });
-      MOL.on('panel-close', function () { activeId = null; render(); });
+      MOL.on('panel-close', function () { activeId = null; activeSector = null; render(); });
     },
     resize: resize,
+    setMode: setMode,
     fitLocs: fitLocs,
     reset: reset,
     setRelated: function (ids) { related = {}; (ids || []).forEach(function (i) { related[i] = true; }); render(); },

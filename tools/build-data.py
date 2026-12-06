@@ -12,7 +12,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "src" / "data"
-NAMES = ["locations", "timeline", "archive", "sectors", "quiz", "compare", "map"]
+NAMES = ["locations", "timeline", "archive", "sectors", "compare", "map"]
 
 bundle = {}
 for name in NAMES:

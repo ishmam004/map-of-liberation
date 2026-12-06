@@ -1,23 +1,307 @@
 {
-  "review": "Compiled from Banglapedia and widely used published lists of the 11 sectors, which establish the sectors in July 1971. Area descriptions are simplified, in words only; no boundaries are drawn. Verify every row against the Ministry of Defence gazette (1973) and Banglapedia before public launch.",
-  "intro": "At the Sector Commanders' Conference held in July 1971 (11 to 17 July in most accounts) the liberation forces were organised into eleven sectors, each under a commander directing guerrilla operations through sub-sectors.",
+  "review": "Compiled from Banglapedia, the Wikipedia sector list and a Dhaka Tribune article on notable battles. Sources differ on some headquarters, areas, dates and force sizes; differences are noted on each sector. Verify against the Ministry of Defence gazette (1973) and the Liberation War Museum before launch.",
+  "intro": "At the Sector Commanders' Conference held from 11 to 17 July 1971 (Banglapedia gives 10 to 17 July), the liberation forces were organised into eleven sectors under Colonel M. A. G. Osmani as Commander-in-Chief. Each sector was led by a commander and divided into sub-sectors where guerrilla and regular units operated. Three brigade-sized formations, Z Force, K Force and S Force, were raised later in 1971 from regular East Bengal Regiment battalions.",
+  "mapNote": "Sector markers show the general area where each sector operated. They are anchor points, not boundaries. Sector headquarters were mostly just across the border in India, and no verified boundary map is used.",
+  "forces": {
+    "Z Force": "Raised in July 1971 under Maj Ziaur Rahman from the 1st, 3rd and 8th East Bengal Regiment.",
+    "K Force": "Raised under Maj Khaled Mosharraf from the 4th, 9th and 10th East Bengal Regiment (September 1971).",
+    "S Force": "Raised under Maj K. M. Shafiullah from the 2nd and 11th East Bengal Regiment (October 1971)."
+  },
   "sectors": [
-    { "n": 1, "area": "Chattogram district and the Chattogram Hill Tracts, up to the Feni River", "commanders": ["Maj Ziaur Rahman", "Capt Rafiqul Islam"], "note": "Headquarters at Harina." },
-    { "n": 2, "area": "Parts of Noakhali, Comilla, Dhaka and Faridpur", "commanders": ["Maj Khaled Mosharraf", "Maj A. T. M. Haider"], "note": "" },
-    { "n": 3, "area": "Parts of Comilla, Sylhet and the Dhaka region", "commanders": ["Maj K. M. Shafiullah", "Maj A. N. M. Nuruzzaman"], "note": "Maj Shafiullah established a headquarters at Teliapara Tea Garden." },
-    { "n": 4, "area": "Eastern Sylhet", "commanders": ["Maj C. R. Dutta"], "note": "" },
-    { "n": 5, "area": "Northern Sylhet", "commanders": ["Maj Mir Shawkat Ali"], "note": "" },
-    { "n": 6, "area": "Rangpur and part of Dinajpur", "commanders": ["Wing Cdr M. K. Bashar"], "note": "" },
-    { "n": 7, "area": "Rajshahi, Pabna, Bogra and part of Dinajpur", "commanders": ["Maj Nazmul Haq", "Maj Kazi Nuruzzaman"], "note": "" },
-    { "n": 8, "area": "Kushtia, Jessore, Khulna and part of Faridpur", "commanders": ["Maj Abu Osman Chowdhury", "Maj M. A. Manzoor"], "note": "Mujibnagar lies within this operational region." },
-    { "n": 9, "area": "Barishal, Patuakhali and southern Khulna", "commanders": ["Maj M. A. Jalil", "Maj Joynal Abedin"], "note": "" },
-    { "n": 10, "area": "No fixed territory", "commanders": ["Placed directly under the Commander-in-Chief"], "note": "Naval commandos and the Commander-in-Chief's special force." },
-    { "n": 11, "area": "Mymensingh and Tangail", "commanders": ["Maj Ziaur Rahman (initially)", "Maj Abu Taher", "Flt Lt M. Hamidullah Khan"], "note": "" }
+    {
+      "n": 1, "title": "Sector 1", "short": "Chattogram and the Hill Tracts",
+      "anchor": { "lat": 22.55, "lng": 91.98 },
+      "hq": "Harina (across the border in Tripura, India)",
+      "area": "Chattogram district, the Chattogram Hill Tracts and the eastern Noakhali area along the Muhuri river.",
+      "areas": ["Chattogram district", "Chattogram Hill Tracts", "Eastern Noakhali (Muhuri river area)"],
+      "subsectors": ["Rishimukh", "Sreenagar", "Manughat", "Tabalchhari", "Dimagiri"],
+      "commanders": [
+        { "name": "Maj Ziaur Rahman", "term": "10 April to 5 May 1971" },
+        { "name": "Capt Rafiqul Islam", "term": "10 June 1971 onwards" }
+      ],
+      "forces": ["About 10,000 fighters is the figure given by Banglapedia; other sources do not state a strength."],
+      "formations": ["Z Force was raised under Ziaur Rahman, the first sector commander here."],
+      "events": [
+        { "date": "To 21 June 1971", "title": "Defence of the Belonia Bulge", "text": "Sectors 1 and 2 jointly held the Belonia salient on the Feni border until 21 June, according to Banglapedia." },
+        { "date": "28 August 1971", "title": "Mirersarai train ambush", "text": "A guerrilla group laid mines on the railway line at Mirersarai and derailed a train carrying Pakistani troops. The Dhaka Tribune reports heavy enemy losses." },
+        { "date": "9 December 1971", "title": "Nazirhat", "text": "A guerrilla company led by Lt Shawkat attacked Pakistani troops at Nazirhat, with losses on both sides." },
+        { "date": "16 December 1971", "title": "Surrender in the Chattogram area", "text": "Pakistani forces surrendered at Chattogram, Sitakunda and Kumira." }
+      ],
+      "related": ["loc-03"],
+      "note": "Radio broadcasts from Kalurghat in March 1971 took place in this area before the sectors were formed.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 2, "title": "Sector 2", "short": "Dhaka, Comilla, Faridpur and part of Noakhali",
+      "anchor": { "lat": 23.5, "lng": 91.0 },
+      "hq": "Melaghar (across the border in Tripura, near Agartala)",
+      "area": "Dhaka, Comilla and Faridpur districts and part of Noakhali, including urban guerrilla activity in Dhaka city.",
+      "areas": ["Dhaka district (including the city)", "Comilla district", "Faridpur district", "Part of Noakhali"],
+      "subsectors": ["Gangasagar / Akhaura / Kasba", "Mandabhav", "Shalda-nadi", "Matinagar", "Nirbhoypur", "Rajnagar", "Nagarkandha"],
+      "commanders": [
+        { "name": "Maj Khaled Mosharraf", "term": "10 April to 22 September 1971" },
+        { "name": "Maj A. T. M. Haider", "term": "22 September 1971 onwards" }
+      ],
+      "forces": ["Banglapedia gives about 35,000 fighters, of whom around 6,000 were regular troops. Estimates vary between sources."],
+      "formations": ["K Force, raised under Khaled Mosharraf, drew on this sector's regular battalions."],
+      "events": [
+        { "date": "To 21 June 1971", "title": "Belonia Bulge", "text": "Together with Sector 1, the sector helped hold the Belonia salient until 21 June." },
+        { "date": "1971", "title": "Comilla to Feni highway", "text": "The sector's units denied the Pakistan Army free use of the Comilla to Feni stretch of the Dhaka to Chattogram highway." },
+        { "date": "1971", "title": "Urban guerrilla actions in Dhaka", "text": "Small guerrilla groups carried out attacks inside Dhaka, a part of the sector's work noted by Banglapedia." },
+        { "date": "15 December 1971", "title": "Mainamati cantonment", "text": "The Dhaka Tribune reports that the 9th East Bengal Regiment besieged the Pakistani garrison at Mainamati and that a part of it surrendered before the general surrender on 16 December." }
+      ],
+      "related": ["loc-01", "loc-02", "loc-07", "loc-08", "loc-10"],
+      "note": "Dhaka lies in this sector's area, so the Dhaka locations are linked here.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 3, "title": "Sector 3", "short": "Brahmanbaria, Habiganj and the Sylhet border",
+      "anchor": { "lat": 24.15, "lng": 91.55 },
+      "hq": "Hejamara (Tripura, India), according to Banglapedia. The Wikipedia list gives no headquarters.",
+      "area": "The area between Churaman Kathi near Sreemangal in the north and Singerbil in Brahmanbaria in the south, along the Tripura border.",
+      "areas": ["Brahmanbaria", "Habiganj and the Sreemangal area", "Part of Sylhet", "Part of the Dhaka region"],
+      "subsectors": ["Asrambari", "Baghaibari", "Hatkata", "Simla", "Panchabati", "Mantala", "Vijoynagar", "Kalachhora", "Kalkalia", "Bamutia"],
+      "commanders": [
+        { "name": "Maj K. M. Shafiullah", "term": "10 April to 21 July 1971" },
+        { "name": "Capt A. N. M. Nuruzzaman", "term": "23 July 1971 onwards" }
+      ],
+      "forces": ["Banglapedia counts 19 guerrilla bases and about 30,000 fighters by November 1971. Estimates vary."],
+      "formations": ["S Force was raised under Shafiullah from the 2nd and 11th East Bengal Regiment in October 1971."],
+      "events": [
+        { "date": "1971", "title": "Road and rail sabotage", "text": "Bridges on the Comilla to Sylhet road were blown, and a train was destroyed by an anti-tank mine near Shayestaganj." },
+        { "date": "7 to 16 August 1971", "title": "Katiadi ambush", "text": "After a setback at Belabo, Pakistani troops moving by steamer towards Katiadi came under fire from S Force and several vessels were destroyed, according to the Dhaka Tribune." },
+        { "date": "13 to 16 December 1971", "title": "The advance on Dhaka", "text": "S Force units entered the Dhaka area. At Demra in the early hours Pakistani forces surrendered to them, as reported by the Dhaka Tribune." }
+      ],
+      "related": ["loc-04"],
+      "note": "Daily Star and Financial Express accounts describe Teliapara as an early base for Maj Shafiullah's forces.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 4, "title": "Sector 4", "short": "Habiganj to Kanaighat, eastern Sylhet",
+      "anchor": { "lat": 24.65, "lng": 92.0 },
+      "hq": "Karimganj, later Masimpur (Assam, India)",
+      "area": "From the Habiganj area in the north to Kanaighat in the south along roughly 100 miles (about 160 km) of the Indian border, the length given varies by source.",
+      "areas": ["Habiganj subdivision", "Eastern Sylhet up to Kanaighat"],
+      "subsectors": ["Jalalpur", "Barapunji", "Amlasid", "Kukital", "Kailas Shahar", "Kamalpur"],
+      "commanders": [
+        { "name": "Maj Chitta Ranjan Dutta", "term": "10 April 1971 onwards" },
+        { "name": "Capt A. Rob", "term": "dates not given" }
+      ],
+      "forces": ["Banglapedia gives about 9,000 guerrillas and 4,000 regular troops."],
+      "formations": ["Z Force operated in the Sylhet region with units of this and the neighbouring sector."],
+      "events": [
+        { "date": "19 June 1971", "title": "Latitila operation", "text": "In a dawn attack, Mukti Bahini forces surrounded a Pakistani camp at Latitila. Soldiers of the Baloch unit fled into the woods and many were killed, according to the Dhaka Tribune." },
+        { "date": "15 and 16 December 1971", "title": "Khadimnagar", "text": "Joint forces besieged the Pakistani headquarters at Khadimnagar, and the garrison surrendered on 16 December." }
+      ],
+      "related": [],
+      "note": "Sources differ on the sector's western limit and on the length of border it covered.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 5, "title": "Sector 5", "short": "North-eastern Sylhet, Durgapur to Tamabil",
+      "anchor": { "lat": 25.0, "lng": 91.75 },
+      "hq": "Banshtola (Meghalaya, India)",
+      "area": "From Durgapur to Dawki (Tamabil) along the border of the Sylhet district.",
+      "areas": ["North-eastern Sylhet district", "The Sunamganj border area"],
+      "subsectors": ["Muktapur", "Dawki", "Shela", "Bholaganj", "Balat", "Barachhara", "Sangram Punji (Jaflong)"],
+      "commanders": [
+        { "name": "Maj Mir Shawkat Ali", "term": "10 April 1971 onwards" }
+      ],
+      "forces": ["Banglapedia gives about 800 regular troops and 5,000 guerrillas."],
+      "formations": ["Z Force units fought in this region from October 1971."],
+      "events": [
+        { "date": "1971", "title": "Raid on Chhatak", "text": "Banglapedia describes the raid on Chhatak as the sector's most successful operation. Bridges on the Sylhet to Tamabil and Sylhet to Sunamganj roads were also blown." },
+        { "date": "30 October 1971", "title": "Gourinagar", "text": "Forces led by Maj Taheruddin Akhanzee attacked the Pakistani camp at Gourinagar with mortar cover from the sector commander." },
+        { "date": "9 to 16 December 1971", "title": "Govindaganj and Lamakazi", "text": "The sector's forces attacked at Govindaganj and pushed Pakistani troops back to Lamakazi, where Indian aircraft attacked on about 12 December. The garrison later surrendered." }
+      ],
+      "related": [],
+      "note": "",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 6, "title": "Sector 6", "short": "Rangpur and Thakurgaon",
+      "anchor": { "lat": 25.8, "lng": 89.1 },
+      "hq": "Burimari, near Patgram (the only sector headquarters inside Bangladesh, per Banglapedia)",
+      "area": "The whole of Rangpur district and the Thakurgaon subdivision of Dinajpur.",
+      "areas": ["Rangpur district (including Lalmonirhat and Kurigram areas)", "Thakurgaon subdivision of Dinajpur", "Part of Dinajpur"],
+      "subsectors": ["Bhajanpur", "Patgram", "Sahebganj", "Phulbari (Kurigram)", "Mogalhat", "Chilahati"],
+      "commanders": [
+        { "name": "Wing Cdr M. Khademul Bashar", "term": "10 April 1971 onwards" }
+      ],
+      "forces": ["Banglapedia: about 35 bases; the force grew from about 700 to roughly 11,000 by December, of whom about 2,000 were regular troops and 9,000 irregular."],
+      "formations": [],
+      "events": [
+        { "date": "26 to 30 November 1971", "title": "Panchagarh", "text": "Mukti Bahini and two Indian army battalions attacked Panchagarh at night on 26 November in a fight that lasted about four days." },
+        { "date": "13 December 1971", "title": "Saidpur", "text": "About five miles from Saidpur, tanks were engaged and Pakistani tanks destroyed. That evening a large group of Pakistani soldiers, including their battalion commander, surrendered, according to the Dhaka Tribune." }
+      ],
+      "related": [],
+      "note": "Wikipedia's list gives the headquarters as Burimari as well.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 7, "title": "Sector 7", "short": "Rajshahi, Pabna, Bogra and southern Dinajpur",
+      "anchor": { "lat": 24.5, "lng": 89.0 },
+      "hq": "Tarangapur, near Balurghat and Kaliaganj (West Bengal, India)",
+      "area": "Rajshahi, Pabna and Bogra districts and part of Dinajpur.",
+      "areas": ["Rajshahi district", "Pabna district", "Bogra district", "Southern Dinajpur"],
+      "subsectors": ["Malan", "Tapan", "Mehdipur", "Hamzapur", "Anginabad", "Sheikhpara", "Thokrabari", "Lalgola"],
+      "commanders": [
+        { "name": "Maj Nazmul Haq", "term": "10 April to 27 September 1971" },
+        { "name": "Maj Kazi Nuruzzaman", "term": "30 September 1971 onwards" },
+        { "name": "Subedar Major A. Rab", "term": "dates not given" }
+      ],
+      "forces": ["Banglapedia gives about 2,500 regular troops and 12,500 guerrillas."],
+      "formations": [],
+      "events": [
+        { "date": "June and August 1971", "title": "Raids in the Rajshahi area", "text": "Raids were carried out at Maheshkhola and Paragpur in June and on the Mohanpur police station in August, according to Banglapedia." },
+        { "date": "1971", "title": "Ambushes and train derailment", "text": "Capt Idris's group ambushed enemy columns and derailed a train near Parbatipur." },
+        { "date": "13 November 1971", "title": "Shihipur train attack", "text": "Fighters led by Dulu attacked a Pakistani army train at Shihipur, with heavy enemy losses reported by the Dhaka Tribune." },
+        { "date": "16 December 1971", "title": "Nawabganj", "text": "An attack launched at 6 am on Nawabganj ended in victory on the day of the surrender." }
+      ],
+      "related": [],
+      "note": "",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 8, "title": "Sector 8", "short": "Kushtia, Jessore, Khulna (Satkhira) and northern Faridpur",
+      "anchor": { "lat": 23.3, "lng": 89.1 },
+      "hq": "Kalyani (West Bengal, India) per Banglapedia. The Wikipedia list gives Benapole.",
+      "area": "Kushtia, Jessore, the Satkhira subdivision of Khulna and northern Faridpur. In April 1971 the sector was larger, also including Barisal and Patuakhali; it was reconstituted at the end of May.",
+      "areas": ["Kushtia district", "Jessore district", "Khulna district (Satkhira subdivision)", "Northern Faridpur", "Meherpur area (Mujibnagar)"],
+      "subsectors": ["Boyra", "Hakimpur", "Bhomra", "Lalbazar", "Banpur", "Benapole", "Shikarpur"],
+      "commanders": [
+        { "name": "Maj Abu Osman Chowdhury", "term": "10 April to 17 July 1971" },
+        { "name": "Maj M. A. Manzoor", "term": "from 14 August 1971" }
+      ],
+      "forces": ["Banglapedia gives about 3,000 regular troops and 25,000 guerrillas. Regular units infiltrated a few miles inside the border to draw Pakistani attacks."],
+      "formations": ["Sector 8 was merged with Sector 9 before the December offensive, per Banglapedia."],
+      "events": [
+        { "date": "17 April 1971", "title": "Oath at Mujibnagar", "text": "The provisional government took its oath at Baidyanathtala in Meherpur, in this sector's area." },
+        { "date": "November 1971", "title": "Garibpur", "text": "Joint forces of the Mukti Bahini and the Indian Army fought a tank battle at Garibpur near the Jessore border. The Dhaka Tribune places it on 24 November; other accounts give 20 to 21 November." },
+        { "date": "Early December 1971", "title": "Jessore and Narail", "text": "Jessore and Narail were liberated in early December, around 7 December according to the Dhaka Tribune." }
+      ],
+      "related": ["loc-05"],
+      "note": "Sources differ on the headquarters (Kalyani or Benapole) and on the exact date of the Garibpur battle.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 9, "title": "Sector 9", "short": "Barishal, Patuakhali and southern Khulna",
+      "anchor": { "lat": 22.55, "lng": 90.1 },
+      "hq": "Taki, near Basirhat (West Bengal, India) per Banglapedia. The Wikipedia list gives Hasnabad.",
+      "area": "Barishal, Patuakhali, southern Khulna and part of Faridpur.",
+      "areas": ["Barishal district", "Patuakhali district", "Southern Khulna", "Part of Faridpur"],
+      "subsectors": ["Barisal", "Patuakhali", "Shamshernagar"],
+      "commanders": [
+        { "name": "Maj M. A. Jalil", "term": "from 17 July 1971" },
+        { "name": "Maj M. A. Manzur", "term": "dates not given" },
+        { "name": "Maj Joynal Abedin", "term": "dates not given" }
+      ],
+      "forces": ["Banglapedia gives about 20,000 fighters. Estimates vary."],
+      "formations": [],
+      "events": [
+        { "date": "From June 1971", "title": "Uksha border outpost", "text": "Capt Huda captured and held the Uksha border outpost from June." },
+        { "date": "1971", "title": "Police station raids", "text": "Raids were carried out on the Debhata and Shyamnagar police stations." },
+        { "date": "13 to 17 December 1971", "title": "Khulna Newsprint Mill", "text": "The mill's Pakistani garrison, under Brig Hayat Khan, resisted a blockade with heavy firing and air strikes. After the 16 December surrender, Pakistani troops there laid down their arms on 17 December, as reported by the Dhaka Tribune." }
+      ],
+      "related": [],
+      "note": "Sources differ on the headquarters (Taki or Hasnabad).",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    },
+    {
+      "n": 10, "title": "Sector 10", "short": "Naval commandos, no fixed territory",
+      "anchor": null,
+      "hq": "Not stated in the sources used",
+      "area": "No fixed land area. The sector was the naval sector, operating against ports and river shipping, and was placed directly under the Commander-in-Chief.",
+      "areas": ["Ports and rivers: Chattogram, Narayanganj, Daudkandi, Mongla and the Bay of Bengal approaches"],
+      "subsectors": [],
+      "commanders": [
+        { "name": "Lt A. M. Ataul Haque", "term": "17 July to 16 December 1971, per the Wikipedia list" }
+      ],
+      "forces": ["Naval commandos trained from among Bengali Pakistan Navy personnel and others, plus the Commander-in-Chief's special force. Strength is not stated in the sources used."],
+      "formations": ["The commandos were later absorbed into the Bangladesh Navy."],
+      "events": [
+        { "date": "1971", "title": "Limpet-mine attacks", "text": "Naval commandos attacked ships with limpet mines at Chattogram, Narayanganj, Daudkandi and Mongla." },
+        { "date": "1971", "title": "Ships sunk at Chattogram", "text": "Banglapedia credits a Chattogram group with sinking seven ships, including MV Ohrmazd and MV Al-Abbas, with further sinkings in October and November." }
+      ],
+      "related": [],
+      "note": "Sources give different names for the sector's commanders, and the dates of the attacks are not given in the sources used.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Sector Commanders Conference 1971 (Wikiwand)", "url": "https://www.wikiwand.com/en/articles/Bangladesh_Sector_Commanders_Conference_1971" }
+      ]
+    },
+    {
+      "n": 11, "title": "Sector 11", "short": "Mymensingh and Tangail",
+      "anchor": { "lat": 24.6, "lng": 90.1 },
+      "hq": "Teldhala until 10 October 1971, then Mahendraganj (Meghalaya, India)",
+      "area": "Mymensingh and Tangail, excluding the Kishoreganj subdivision, with parts of the Rangpur and Gaibandha border area (Ulipur, Kamalpur, Chilmari) in some accounts.",
+      "areas": ["Mymensingh district", "Tangail district", "Jamalpur and Sherpur border area"],
+      "subsectors": ["Mankachar", "Mahendraganj", "Purakhasia", "Dhalu", "Rangra", "Shibbari", "Bagmara", "Maheshkhola"],
+      "commanders": [
+        { "name": "Maj Ziaur Rahman", "term": "10 June to 10 October 1971" },
+        { "name": "Maj Abu Taher", "term": "10 October to 2 November 1971 (wounded)" },
+        { "name": "Sqn Ldr M. Hamidullah Khan", "term": "from 2 November 1971" }
+      ],
+      "forces": ["Banglapedia gives about 25,000 fighters. In the Tangail area, Kader Siddiqui is credited with raising about 16,000 guerrillas. Estimates vary."],
+      "formations": ["Z Force operated here under Ziaur Rahman."],
+      "events": [
+        { "date": "31 July 1971", "title": "Attack on Kamalpur", "text": "Z Force attacked the Pakistani position at Kamalpur but was held up by artillery fire, heavy rain and minefields, and withdrew." },
+        { "date": "To 4 December 1971", "title": "Siege and fall of Kamalpur", "text": "Fighting around Kamalpur continued from June, with Indian forces joining in late November. The camp fell and Pakistani troops withdrew to Jamalpur on 4 December. Casualty figures differ between accounts and are not given here." },
+        { "date": "1971", "title": "Liberated area at Rahumani", "text": "Subedar Aftab held a large liberated area at Rahumani for about nine months, according to Banglapedia." },
+        { "date": "10 to 16 December 1971", "title": "Jamalpur", "text": "The Pakistani 31st Baloch Regiment surrendered at Jamalpur. The Dhaka Tribune also reports that a surrender offer was first refused." }
+      ],
+      "related": [],
+      "note": "The Dhaka Tribune's battle article does not label its entries by sector; the Kamalpur and Jamalpur entries are placed here because Kamalpur lay in Sector 11.",
+      "sources": [
+        { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+        { "title": "Wikipedia: Battle of Kamalpur", "url": "https://en.wikipedia.org/wiki/Battle_of_Kamalpur" },
+        { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
+        { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" }
+      ]
+    }
   ],
   "sources": [
     { "title": "Banglapedia: War of Liberation, The", "url": "https://en.banglapedia.org/index.php/War_of_Liberation,_The" },
-    { "title": "Banglapedia: Manzoor, Major General Muhammad Abul", "url": "https://en.banglapedia.org/index.php/Manzoor,_Major_General_Muhammad_Abul" },
-    { "title": "List of sectors in the Bangladesh Liberation War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+    { "title": "Wikipedia: List of sectors in the Bangladesh Liberation War", "url": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War" },
+    { "title": "Sector Commanders Conference 1971 (Wikiwand)", "url": "https://www.wikiwand.com/en/articles/Bangladesh_Sector_Commanders_Conference_1971" },
+    { "title": "Dhaka Tribune: Notable battles in the 11 Sectors", "url": "https://www.dhakatribune.com/uncategorized/2013/12/16/notable-battles-in-the-11-sectors" },
     { "title": "The Daily Star: Sectors and Armed Forces of the Liberation War 1971", "url": "https://archive.thedailystar.net/campus/2008/03/04/feature_sectors.htm" }
   ]
 }

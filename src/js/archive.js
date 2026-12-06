@@ -30,10 +30,10 @@
         return MOL.h('div', { class: 'sector' },
           MOL.h('b', { text: String(s.n) }), MOL.h('span', { class: 'muted', text: 'SECTOR' }),
           MOL.h('p', { text: s.area }),
-          MOL.h('p', { class: 'cmd', text: 'Commander' + (s.commanders.length > 1 ? 's' : '') + ': ' + s.commanders.join('; ') }),
-          s.note ? MOL.h('p', { class: 'muted', text: s.note }) : null);
+          MOL.h('p', { class: 'cmd', text: 'Commander' + (s.commanders.length > 1 ? 's' : '') + ': ' + s.commanders.map(function (c) { return c.name; }).join('; ') }),
+          MOL.h('button', { class: 'btn btn-ghost small map-link', type: 'button', onclick: function () { MOL.go('map'); setTimeout(function () { MOL.panel.openSector(s.n); }, 80); } }, 'Full details on the map'));
       })),
-      MOL.h('p', { class: 'muted', style: 'font-size:.85rem;margin-top:12px', text: 'A separate sector map is not included because verified boundary data was not available; sectors are described in words only.' }),
+      MOL.h('p', { class: 'muted', style: 'font-size:.85rem;margin-top:12px', text: 'Sector markers on the map show general areas only. Verified boundary data was not available, so no boundaries are drawn.' }),
       MOL.h('ul', { class: 'src-list', style: 'margin-top:8px' }, S.sources.map(function (s) {
         return MOL.h('li', null, MOL.h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', text: s.title }));
       })));

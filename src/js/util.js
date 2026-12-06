@@ -78,6 +78,12 @@ window.MOL = window.MOL || {};
     return c ? c.color : '#3478C8';
   };
 
+  /** Public link to share: configured short link, else this page's address without the hash. */
+  MOL.shareUrl = function () {
+    var c = window.MOL_CONFIG && window.MOL_CONFIG.shareUrl;
+    return c ? c : location.href.split('#')[0];
+  };
+
   MOL.go = function (view, opts) {
     MOL.emit('navigate', { view: view, opts: opts || {} });
   };
